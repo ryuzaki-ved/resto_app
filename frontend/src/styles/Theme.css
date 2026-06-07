@@ -1,0 +1,35 @@
+/* Alert Error */
+.alert-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fef2f2;
+  border: 1px solid #ef4444;
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: #dc2626;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+/* Reset Button */
+.reset-button {
+  padding: 12px 20px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.reset-button:hover {
+  background: #e5e7eb;
+}
+
+/* Fix for Save button cut-off */
+.theme-container {
+  padding-bottom: 3rem;
+}

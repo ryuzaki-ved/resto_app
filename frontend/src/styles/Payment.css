@@ -1,0 +1,142 @@
+/* Back Button */
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--primary-color);
+  font-size: 14px;
+  margin-bottom: 16px;
+  padding: 0;
+}
+
+/* Plan Summary */
+.plan-summary {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.plan-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  padding: 4px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.plan-summary-row:last-child {
+  border-bottom: none;
+}
+
+.package-tag {
+  background: var(--accent-color);
+  color: var(--primary-color);
+  border-radius: 12px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Method Card Selected */
+.method-card.selected {
+  border-color: var(--primary-color) !important;
+  background: #fff8f0 !important;
+}
+
+/* Payment Timer */
+.payment-timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #92400e;
+  margin-bottom: 16px;
+}
+
+/* Amount Highlight */
+.amount-highlight {
+  font-size: 20px;
+  color: var(--primary-color);
+}
+
+/* QR Wrapper */
+.qr-wrapper {
+  display: flex;
+  justify-content: center;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+/* QR Steps */
+.qr-steps {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.qr-steps span {
+  background: #f3f4f6;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #374151;
+}
+
+/* UPI ID Box */
+.upi-id-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* Reference Note */
+.ref-note {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* Back Payment Button */
+.back-payment-btn {
+  background: #e5e7eb;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Success Modal */
+.success-icon-wrapper {
+  background: #f0fdf4;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
